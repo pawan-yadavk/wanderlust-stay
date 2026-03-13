@@ -101,5 +101,3 @@ public/
 Pawan Kumar
 Computer Science Student
 Sagar Institute of Research and Technology, Bhopal
-
-YouTube Channel: Code & College Vlog
